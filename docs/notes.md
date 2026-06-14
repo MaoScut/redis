@@ -1,0 +1,3 @@
+server.max_new_conns_per_cycle
+这个参数是控制一轮最多创建几个conn, 目前rdma没有这个控制呢
+
